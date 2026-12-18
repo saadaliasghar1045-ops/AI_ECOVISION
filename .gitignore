@@ -8,5 +8,9 @@ __pycache__/
 # Ignore environment variables / API keys
 .env
 
-# Ignore specific files or datasets
-
+# Ignore model weights and temporary test files
+*.pt
+*.onnx
+*.ts
+src/pipeline/temp/
+src/models/
